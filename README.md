@@ -7,6 +7,23 @@
 Navneet Singh's portfolio for **ArchiTECH-I3D**, **ArchiTECH-MCP** and
 **ArchiTECH-Assistant**.
 
+<!-- architech-docs-motion:v1 -->
+<p align="center"><img src=".github/architech-brand/readme-motion.svg" width="840" alt="Selected work. A portfolio of BIM tools, automation and visualization. Browse, Inspect, Verify."></p>
+
+A portfolio of BIM tools, automation and visualization.
+
+<details>
+<summary><b>Explore this project</b></summary>
+
+**Browse → Inspect → Verify**
+
+- [Current presentation](#current-presentation)
+- [Implementation](#implementation)
+- [Verify](#verify)
+
+</details>
+<!-- /architech-docs-motion:v1 -->
+
 Live site: https://architech97.github.io/architech-portfolio/
 
 ## Current presentation
